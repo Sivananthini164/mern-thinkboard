@@ -17,6 +17,7 @@
     "dist": "^0.1.2",
     "gh-pages": "^6.3.0",
     "lucide-react": "^0.510.0",
+    "mern-thinkboard": "file:..",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "react-hot-toast": "^2.5.2",
